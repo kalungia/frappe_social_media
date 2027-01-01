@@ -1,0 +1,475 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2026-12-22 17:56:21.694016",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_when",
+  "task_name",
+  "enabled",
+  "paused_reason",
+  "trigger_type",
+  "ref_doctype",
+  "event",
+  "watch_fields",
+  "column_break_when",
+  "frequency",
+  "run_time",
+  "weekdays",
+  "month_day",
+  "cron",
+  "pick_records",
+  "pick_count",
+  "pick_order",
+  "feed_url",
+  "feed_format",
+  "json_items_path",
+  "json_id_field",
+  "feed_interval",
+  "feed_seen",
+  "webhook_token",
+  "next_run_at",
+  "section_which",
+  "conditions",
+  "condition_expression",
+  "becomes_true",
+  "record_scope",
+  "records",
+  "section_write",
+  "use_ai",
+  "instructions",
+  "rules",
+  "include_fields",
+  "include_children",
+  "image_fields",
+  "brand_logo",
+  "template",
+  "column_break_write",
+  "accounts",
+  "labels",
+  "section_output",
+  "output_mode",
+  "schedule_mode",
+  "delay_hours",
+  "date_field",
+  "date_offset_hours",
+  "time_of_day",
+  "notify_users",
+  "section_limits",
+  "daily_cap",
+  "cooldown_days",
+  "max_failures",
+  "column_break_stats",
+  "failure_count",
+  "posts_count",
+  "last_run_at",
+  "last_status"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_when",
+   "fieldtype": "Section Break",
+   "label": "When"
+  },
+  {
+   "fieldname": "task_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Task Name",
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "paused_reason",
+   "fieldtype": "Small Text",
+   "label": "Paused Reason",
+   "read_only": 1
+  },
+  {
+   "default": "Record event",
+   "fieldname": "trigger_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Trigger",
+   "options": "Record event\nSchedule\nFeed\nWebhook"
+  },
+  {
+   "fieldname": "ref_doctype",
+   "fieldtype": "Link",
+   "label": "DocType",
+   "options": "DocType"
+  },
+  {
+   "default": "Created",
+   "fieldname": "event",
+   "fieldtype": "Select",
+   "label": "Event",
+   "options": "Created\nUpdated\nField changes\nSubmitted\nCancelled\nDeleted"
+  },
+  {
+   "fieldname": "watch_fields",
+   "fieldtype": "JSON",
+   "label": "Watch Fields"
+  },
+  {
+   "fieldname": "column_break_when",
+   "fieldtype": "Column Break",
+   "label": "Column Break When"
+  },
+  {
+   "default": "Weekly",
+   "fieldname": "frequency",
+   "fieldtype": "Select",
+   "label": "Frequency",
+   "options": "Daily\nWeekly\nMonthly\nCron"
+  },
+  {
+   "default": "09:00:00",
+   "fieldname": "run_time",
+   "fieldtype": "Time",
+   "label": "Run At"
+  },
+  {
+   "description": "Comma-separated: mon,tue,wed,thu,fri,sat,sun",
+   "fieldname": "weekdays",
+   "fieldtype": "Data",
+   "label": "Weekdays"
+  },
+  {
+   "default": "1",
+   "fieldname": "month_day",
+   "fieldtype": "Int",
+   "label": "Day of Month"
+  },
+  {
+   "fieldname": "cron",
+   "fieldtype": "Data",
+   "label": "Cron Expression"
+  },
+  {
+   "default": "0",
+   "fieldname": "pick_records",
+   "fieldtype": "Check",
+   "label": "Pick Records Each Run"
+  },
+  {
+   "default": "1",
+   "fieldname": "pick_count",
+   "fieldtype": "Int",
+   "label": "Records Per Run"
+  },
+  {
+   "default": "Newest first",
+   "fieldname": "pick_order",
+   "fieldtype": "Select",
+   "label": "Pick Order",
+   "options": "Newest first\nOldest first\nRandom"
+  },
+  {
+   "fieldname": "feed_url",
+   "fieldtype": "Data",
+   "label": "Feed URL",
+   "options": "URL"
+  },
+  {
+   "default": "RSS or Atom",
+   "fieldname": "feed_format",
+   "fieldtype": "Select",
+   "label": "Feed Format",
+   "options": "RSS or Atom\nJSON"
+  },
+  {
+   "fieldname": "json_items_path",
+   "fieldtype": "Data",
+   "label": "JSON Items Path"
+  },
+  {
+   "fieldname": "json_id_field",
+   "fieldtype": "Data",
+   "label": "JSON Id Field"
+  },
+  {
+   "default": "Hourly",
+   "fieldname": "feed_interval",
+   "fieldtype": "Select",
+   "label": "Check Every",
+   "options": "15 minutes\nHourly\nDaily"
+  },
+  {
+   "fieldname": "feed_seen",
+   "fieldtype": "Long Text",
+   "hidden": 1,
+   "label": "Feed Seen",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "webhook_token",
+   "fieldtype": "Password",
+   "label": "Webhook Token",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "next_run_at",
+   "fieldtype": "Datetime",
+   "label": "Next Run At",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_which",
+   "fieldtype": "Section Break",
+   "label": "Which Records"
+  },
+  {
+   "fieldname": "conditions",
+   "fieldtype": "Table",
+   "label": "Conditions",
+   "options": "Social Task Condition"
+  },
+  {
+   "fieldname": "condition_expression",
+   "fieldtype": "Code",
+   "label": "Condition Expression",
+   "options": "Python"
+  },
+  {
+   "default": "0",
+   "fieldname": "becomes_true",
+   "fieldtype": "Check",
+   "label": "Only When It Becomes True"
+  },
+  {
+   "default": "All matching",
+   "fieldname": "record_scope",
+   "fieldtype": "Select",
+   "label": "Records",
+   "options": "All matching\nSpecific records"
+  },
+  {
+   "fieldname": "records",
+   "fieldtype": "JSON",
+   "label": "Specific Records"
+  },
+  {
+   "fieldname": "section_write",
+   "fieldtype": "Section Break",
+   "label": "What To Write"
+  },
+  {
+   "default": "1",
+   "fieldname": "use_ai",
+   "fieldtype": "Check",
+   "label": "Write With AI"
+  },
+  {
+   "fieldname": "instructions",
+   "fieldtype": "Small Text",
+   "label": "Instructions"
+  },
+  {
+   "fieldname": "rules",
+   "fieldtype": "Small Text",
+   "label": "Rules"
+  },
+  {
+   "fieldname": "include_fields",
+   "fieldtype": "JSON",
+   "label": "Fields To Include"
+  },
+  {
+   "default": "0",
+   "fieldname": "include_children",
+   "fieldtype": "Check",
+   "label": "Summarise Child Tables"
+  },
+  {
+   "fieldname": "image_fields",
+   "fieldtype": "JSON",
+   "label": "Image Fields"
+  },
+  {
+   "default": "0",
+   "fieldname": "brand_logo",
+   "fieldtype": "Check",
+   "label": "Brand Logo When No Image"
+  },
+  {
+   "fieldname": "template",
+   "fieldtype": "Code",
+   "label": "Template",
+   "options": "Jinja"
+  },
+  {
+   "fieldname": "column_break_write",
+   "fieldtype": "Column Break",
+   "label": "Column Break Write"
+  },
+  {
+   "fieldname": "accounts",
+   "fieldtype": "JSON",
+   "label": "Accounts"
+  },
+  {
+   "fieldname": "labels",
+   "fieldtype": "JSON",
+   "label": "Labels"
+  },
+  {
+   "fieldname": "section_output",
+   "fieldtype": "Section Break",
+   "label": "Where And When It Posts"
+  },
+  {
+   "default": "Draft",
+   "fieldname": "output_mode",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Output",
+   "options": "Draft\nSchedule\nPost now"
+  },
+  {
+   "default": "Next free slot",
+   "fieldname": "schedule_mode",
+   "fieldtype": "Select",
+   "label": "Schedule",
+   "options": "Next free slot\nHours after the event\nFrom a date field\nTime of day"
+  },
+  {
+   "default": "2",
+   "fieldname": "delay_hours",
+   "fieldtype": "Float",
+   "label": "Hours After"
+  },
+  {
+   "fieldname": "date_field",
+   "fieldtype": "Data",
+   "label": "Date Field"
+  },
+  {
+   "fieldname": "date_offset_hours",
+   "fieldtype": "Float",
+   "label": "Offset Hours"
+  },
+  {
+   "default": "09:00:00",
+   "fieldname": "time_of_day",
+   "fieldtype": "Time",
+   "label": "Time Of Day"
+  },
+  {
+   "fieldname": "notify_users",
+   "fieldtype": "JSON",
+   "label": "Notify Users"
+  },
+  {
+   "fieldname": "section_limits",
+   "fieldtype": "Section Break",
+   "label": "Limits"
+  },
+  {
+   "default": "5",
+   "fieldname": "daily_cap",
+   "fieldtype": "Int",
+   "label": "Max Posts Per Day"
+  },
+  {
+   "default": "7",
+   "fieldname": "cooldown_days",
+   "fieldtype": "Int",
+   "label": "Cooldown Days Per Record"
+  },
+  {
+   "default": "3",
+   "fieldname": "max_failures",
+   "fieldtype": "Int",
+   "label": "Pause After Failures"
+  },
+  {
+   "fieldname": "column_break_stats",
+   "fieldtype": "Column Break",
+   "label": "Column Break Stats"
+  },
+  {
+   "fieldname": "failure_count",
+   "fieldtype": "Int",
+   "label": "Failures In A Row",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "posts_count",
+   "fieldtype": "Int",
+   "label": "Posts Made",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_run_at",
+   "fieldtype": "Datetime",
+   "label": "Last Run At",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_status",
+   "fieldtype": "Data",
+   "label": "Last Status",
+   "no_copy": 1,
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-22 17:56:21.694016",
+ "modified_by": "Administrator",
+ "module": "Frappe Social Media",
+ "name": "Social Task",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Social Media Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "search_fields": "task_name",
+ "show_title_field_in_link": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "task_name"
+}

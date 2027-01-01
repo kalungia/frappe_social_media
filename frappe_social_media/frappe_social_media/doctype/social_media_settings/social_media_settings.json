@@ -1,0 +1,115 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "creation": "2026-12-22 01:10:10.567579",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "timezone",
+  "time_format",
+  "week_starts_on",
+  "appearance",
+  "admin_email",
+  "default_accounts",
+  "draft_replies_automatically",
+  "posting_times_section",
+  "posting_times"
+ ],
+ "fields": [
+  {
+   "description": "Defaults to the system timezone",
+   "fieldname": "timezone",
+   "fieldtype": "Autocomplete",
+   "label": "Timezone"
+  },
+  {
+   "default": "12",
+   "fieldname": "time_format",
+   "fieldtype": "Select",
+   "label": "Time Format",
+   "options": "12\n24"
+  },
+  {
+   "default": "1",
+   "description": "0 = Sunday, 1 = Monday",
+   "fieldname": "week_starts_on",
+   "fieldtype": "Select",
+   "label": "Week Starts On",
+   "options": "0\n1"
+  },
+  {
+   "default": "light",
+   "fieldname": "appearance",
+   "fieldtype": "Select",
+   "label": "Appearance",
+   "options": "light\ndark\nsystem"
+  },
+  {
+   "fieldname": "admin_email",
+   "fieldtype": "Data",
+   "label": "Admin Email",
+   "options": "Email"
+  },
+  {
+   "fieldname": "default_accounts",
+   "fieldtype": "JSON",
+   "label": "Default Accounts"
+  },
+  {
+   "default": "1",
+   "fieldname": "draft_replies_automatically",
+   "fieldtype": "Check",
+   "label": "Draft answers to replies automatically"
+  },
+  {
+   "fieldname": "posting_times_section",
+   "fieldtype": "Section Break",
+   "label": "Posting times"
+  },
+  {
+   "description": "The weekly times posts go out by default. Empty means 9:00, 12:00 and 17:00 every day.",
+   "fieldname": "posting_times",
+   "fieldtype": "Table",
+   "label": "Posting times",
+   "options": "Social Posting Time"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-23 12:26:22.833179",
+ "modified_by": "Administrator",
+ "module": "Frappe Social Media",
+ "name": "Social Media Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "Social Media Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,244 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2026-12-22 14:34:04.794101",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "account",
+  "provider",
+  "status",
+  "commented_at",
+  "column_break_post",
+  "post",
+  "provider_post_id",
+  "post_text",
+  "post_url",
+  "post_created_at",
+  "section_comment",
+  "comment_id",
+  "parent_comment_id",
+  "author_id",
+  "author_name",
+  "author_handle",
+  "author_avatar",
+  "comment_text",
+  "section_answer",
+  "draft_status",
+  "drafted_reply",
+  "suggest_skip",
+  "skip_reason",
+  "column_break_answer",
+  "posted_reply",
+  "posted_at",
+  "posted_reply_id",
+  "error",
+  "network_data"
+ ],
+ "fields": [
+  {
+   "fieldname": "account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Account",
+   "options": "Social Account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "provider",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "Network"
+  },
+  {
+   "default": "To answer",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "To answer\nAnswered\nSkipped"
+  },
+  {
+   "fieldname": "commented_at",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Commented At"
+  },
+  {
+   "fieldname": "column_break_post",
+   "fieldtype": "Column Break",
+   "label": "Column Break Post"
+  },
+  {
+   "fieldname": "post",
+   "fieldtype": "Link",
+   "label": "Post",
+   "options": "Social Post"
+  },
+  {
+   "fieldname": "provider_post_id",
+   "fieldtype": "Data",
+   "label": "Network post ID"
+  },
+  {
+   "fieldname": "post_text",
+   "fieldtype": "Small Text",
+   "label": "Post Text"
+  },
+  {
+   "fieldname": "post_url",
+   "fieldtype": "Small Text",
+   "label": "Post URL"
+  },
+  {
+   "fieldname": "post_created_at",
+   "fieldtype": "Datetime",
+   "label": "Post Created At"
+  },
+  {
+   "fieldname": "section_comment",
+   "fieldtype": "Section Break",
+   "label": "Comment"
+  },
+  {
+   "fieldname": "comment_id",
+   "fieldtype": "Data",
+   "label": "Comment ID",
+   "reqd": 1
+  },
+  {
+   "fieldname": "parent_comment_id",
+   "fieldtype": "Data",
+   "label": "Parent comment ID"
+  },
+  {
+   "fieldname": "author_id",
+   "fieldtype": "Data",
+   "label": "Author ID"
+  },
+  {
+   "fieldname": "author_name",
+   "fieldtype": "Data",
+   "label": "Author Name"
+  },
+  {
+   "fieldname": "author_handle",
+   "fieldtype": "Data",
+   "label": "Author Handle"
+  },
+  {
+   "fieldname": "author_avatar",
+   "fieldtype": "Small Text",
+   "label": "Author avatar URL"
+  },
+  {
+   "fieldname": "comment_text",
+   "fieldtype": "Text",
+   "label": "Comment Text"
+  },
+  {
+   "fieldname": "section_answer",
+   "fieldtype": "Section Break",
+   "label": "Answer"
+  },
+  {
+   "fieldname": "draft_status",
+   "fieldtype": "Select",
+   "label": "Draft Status",
+   "options": "\nDrafting\nDrafted\nFailed"
+  },
+  {
+   "fieldname": "drafted_reply",
+   "fieldtype": "Text",
+   "label": "Drafted Reply"
+  },
+  {
+   "default": "0",
+   "fieldname": "suggest_skip",
+   "fieldtype": "Check",
+   "label": "Suggest skipping"
+  },
+  {
+   "fieldname": "skip_reason",
+   "fieldtype": "Data",
+   "label": "Skip Reason"
+  },
+  {
+   "fieldname": "column_break_answer",
+   "fieldtype": "Column Break",
+   "label": "Column Break Answer"
+  },
+  {
+   "fieldname": "posted_reply",
+   "fieldtype": "Text",
+   "label": "Posted Reply"
+  },
+  {
+   "fieldname": "posted_at",
+   "fieldtype": "Datetime",
+   "label": "Posted At"
+  },
+  {
+   "fieldname": "posted_reply_id",
+   "fieldtype": "Small Text",
+   "label": "Posted reply ID"
+  },
+  {
+   "fieldname": "error",
+   "fieldtype": "Small Text",
+   "label": "Error"
+  },
+  {
+   "fieldname": "network_data",
+   "fieldtype": "JSON",
+   "label": "Network data"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-22 14:34:04.794101",
+ "modified_by": "Administrator",
+ "module": "Frappe Social Media",
+ "name": "Social Reply",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Social Media Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "commented_at",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "author_name"
+}

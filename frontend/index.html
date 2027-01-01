@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth overflow-x-hidden">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title data-inertia>Frappe Social Media</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" type="image/svg+xml" href="/assets/frappe_social_media/frontend/favicon.svg" />
+    <script>
+      ;(function () {
+        var root = document.documentElement
+        var preference = null
+        try { preference = localStorage.getItem('social-appearance') } catch (e) {}
+        if (['light', 'dark', 'system'].indexOf(preference) === -1) preference = 'light'
+        var systemDark = window.matchMedia('(prefers-color-scheme: dark)')
+        window.__applyAppearance = function () {
+          var current = root.getAttribute('data-appearance-preference')
+          root.setAttribute('data-appearance', current !== 'system' ? current : systemDark.matches ? 'dark' : 'light')
+        }
+        root.setAttribute('data-appearance-preference', preference)
+        window.__applyAppearance()
+        systemDark.addEventListener('change', window.__applyAppearance)
+      })()
+    </script>
+  </head>
+  <body class="relative overflow-clip font-sans text-fg-neutral-primary">
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

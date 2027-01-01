@@ -1,0 +1,319 @@
+@theme {
+  --font-sans:
+    Inter, ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+    'Segoe UI Symbol', 'Noto Color Emoji';
+
+  --color-primary-50: var(--color-primary-50);
+  --color-primary-100: var(--color-primary-100);
+  --color-primary-200: var(--color-primary-200);
+  --color-primary-500: var(--color-primary-500);
+  --color-primary-700: var(--color-primary-700);
+  --color-primary-800: var(--color-primary-800);
+  --color-primary-900: var(--color-primary-900);
+  --color-primary-context: var(--color-primary-context);
+  --color-primary-hover: color-mix(
+    in srgb,
+    var(--color-primary-500) 85%,
+    var(--color-primary-hover-toward, black)
+  );
+  --color-primary-active: color-mix(
+    in srgb,
+    var(--color-primary-500) 72%,
+    var(--color-primary-hover-toward, black)
+  );
+
+  --color-accent: #84e9f5;
+
+  --color-canvas: #ffffff;
+  --color-fg-accent: color-mix(in srgb, var(--color-accent) 45%, black);
+
+  --color-black-alpha-025: rgb(0 0 0 / 0.025);
+  --color-black-alpha-05: rgb(0 0 0 / 0.05);
+  --color-black-alpha-10: rgb(0 0 0 / 0.1);
+  --color-black-alpha-15: rgb(0 0 0 / 0.15);
+  --color-black-alpha-20: rgb(0 0 0 / 0.2);
+  --color-black-alpha-25: rgb(0 0 0 / 0.25);
+  --color-black-alpha-40: rgb(0 0 0 / 0.4);
+  --color-black-alpha-50: rgba(0 0 0 / 0.5);
+  --color-black-alpha-55: rgb(0 0 0 / 0.55);
+  --color-black-alpha-60: rgb(0 0 0 / 0.6);
+  --color-black-alpha-90: rgba(0 0 0 / 0.9);
+
+  --color-white-alpha-15: rgb(255 255 255 / 0.15);
+  --color-white-alpha-25: rgb(255 255 255 / 0.25);
+
+  --color-fg-neutral-primary: var(--color-black-alpha-90);
+  --color-fg-neutral-secondary: var(--color-black-alpha-60);
+  --color-fg-inverted: #e5e7eb;
+  --color-fg-neutral-tertiary: var(--color-black-alpha-55);
+
+  --color-border: var(--color-black-alpha-10);
+  --color-border-alert-danger: var(--color-fg-error);
+  --color-border-focus: var(--color-primary-500);
+  --color-border-light-neutral: rgba(0 0 0 / 0.05);
+  --color-border-medium-neutral: var(--color-black-alpha-20);
+  --color-border-hover-neutral: rgb(0 0 0 / 0.32);
+  --color-border-strong-neutral: var(--color-black-alpha-50);
+  --color-border-medium-tinted: color-mix(in srgb, var(--color-primary-500) 20%, transparent);
+
+  --color-surface: #ffffff;
+
+  --color-container-neutral: var(--color-black-alpha-025);
+  --color-container-neutral-strong: var(--color-black-alpha-05);
+  --color-container-neutral-stronger: var(--color-black-alpha-10);
+  --color-container-neutral-solid: color-mix(in srgb, black 2.5%, var(--color-canvas));
+  --color-container-neutral-strong-solid: color-mix(in srgb, black 5%, var(--color-surface));
+  --color-container-neutral-faded: var(--background-container-neutral-faded, rgba(0, 0, 0, 0.03));
+  --color-container-accent: color-mix(in srgb, var(--color-accent) 20%, transparent);
+  --color-container-accent-focus: var(--color-accent);
+  --color-container-secondary: color-mix(in srgb, var(--color-primary-500) 10%, transparent);
+  --color-container-secondary-hover: color-mix(in srgb, var(--color-primary-500) 14%, transparent);
+  --color-container-mirrored-light: var(--color-black-alpha-025);
+  --color-container-overlay: color-mix(in srgb, var(--color-surface) 70%, transparent);
+  --color-container-inverted: #19163c;
+
+  --color-pale-neutral: var(--color-black-alpha-15);
+
+  --color-container-info: color-mix(in srgb, var(--color-fg-info) 12%, var(--color-surface));
+  --color-container-progress: color-mix(
+    in srgb,
+    var(--color-fg-progress) 12%,
+    var(--color-surface)
+  );
+  --color-container-success: color-mix(in srgb, var(--color-fg-success) 12%, var(--color-surface));
+  --color-container-warning: color-mix(in srgb, var(--color-fg-warning) 12%, var(--color-surface));
+  --color-container-error: color-mix(in srgb, var(--color-fg-error) 12%, var(--color-surface));
+  --color-fg-info: #255999;
+  --color-fg-progress: #6d34a3;
+  --color-fg-success: #00714a;
+  --color-fg-warning: #8f5d22;
+  --color-fg-error: #b83636;
+
+  --color-dot-neutral: #6b7280;
+  --color-dot-pale: #64748b;
+  --color-dot-info: #2563eb;
+  --color-dot-progress: #7c3aed;
+  --color-dot-success: #16a34a;
+  --color-dot-warning: #d97706;
+  --color-dot-error: #dc2626;
+
+  --color-danger: #a33131;
+  --color-danger-hover: color-mix(in srgb, var(--color-danger) 80%, black);
+  --color-danger-active: color-mix(in srgb, var(--color-danger) 68%, black);
+  --color-danger-muted: color-mix(in srgb, var(--color-danger) 25%, var(--color-surface));
+  --color-container-danger: color-mix(in srgb, var(--color-danger) 12%, var(--color-surface));
+  --color-fg-danger: var(--color-danger);
+  --color-fg-danger-hover: var(--color-danger-hover);
+
+  --color-warning: #cc893d;
+  --color-warning-hover: color-mix(in srgb, var(--color-warning) 85%, white);
+  --color-warning-active: color-mix(in srgb, var(--color-warning) 72%, white);
+  --color-warning-muted: color-mix(in srgb, var(--color-warning) 25%, var(--color-surface));
+
+  --color-success: var(--color-fg-success);
+  --color-success-hover: color-mix(in srgb, var(--color-success) 80%, black);
+  --color-success-active: color-mix(in srgb, var(--color-success) 68%, black);
+  --color-success-muted: color-mix(in srgb, var(--color-success) 25%, var(--color-surface));
+
+  --color-rating: #a8791f;
+
+  --color-link: #1a6ac9;
+  --color-link-hover: color-mix(in srgb, var(--color-link) 80%, black);
+  --color-link-light: color-mix(in srgb, var(--color-link) 45%, var(--color-surface));
+
+  --color-marker-now: var(--color-fg-error);
+
+  --color-engagement-1: color-mix(in srgb, var(--color-success) 25%, var(--color-surface));
+  --color-engagement-2: color-mix(in srgb, var(--color-success) 50%, var(--color-surface));
+  --color-engagement-3: color-mix(in srgb, var(--color-success) 75%, var(--color-surface));
+  --color-engagement-4: var(--color-success);
+
+  --color-bluesky: #0285ff;
+  --color-facebook: #1877f2;
+  --color-gbp: #4079d8;
+  --color-google: #4285f4;
+  --color-instagram: #e4405f;
+  --color-instagram-accent: #3897f0;
+  --color-linkedin: #0a66c2;
+  --color-mastodon: #6364ff;
+  --color-pinterest: #bd081c;
+  --color-pixelfed: #6366f1;
+  --color-threads: #000000;
+  --color-tiktok: #000000;
+  --color-tiktok-accent: #fe2c55;
+  --color-tiktok-splash: #25f4ee;
+  --color-twitter: #000000;
+  --color-youtube: #ff0000;
+  --color-provider-mono: #000000;
+
+  --color-anthropic: #d97757;
+  --color-deepseek: #4d6bfe;
+  --color-gemini: #8b6cef;
+  --color-groq: #f55036;
+  --color-mistral: #f54e01;
+  --color-ollama: #000000;
+  --color-openai: #1a7f64;
+  --color-openrouter: #71717a;
+  --color-xai: #000000;
+
+  --color-n8n: #ea4b71;
+  --color-perplexity: #1fb8cd;
+  --color-raycast: #ff6363;
+
+  --spacing-xxs: 0.25rem;
+  --spacing-xs: 0.5rem;
+  --spacing-s: 0.75rem;
+  --spacing-m: 1.125rem;
+  --spacing-base: 1.5rem;
+  --spacing-l: 3rem;
+  --spacing-xl: 4rem;
+  --spacing-nav: 3.25rem;
+  --spacing-secondary-sidebar: 18rem;
+
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1.125rem;
+  --text-xs--letter-spacing: 0;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.375rem;
+  --text-sm--letter-spacing: -0.005rem;
+  --text-base: 1rem;
+  --text-base--line-height: 1.5rem;
+  --text-base--letter-spacing: -0.011rem;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.625rem;
+  --text-lg--letter-spacing: -0.016rem;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.75rem;
+  --text-xl--letter-spacing: -0.021rem;
+  --text-2xl: 1.5rem;
+  --text-2xl--line-height: 2rem;
+  --text-2xl--letter-spacing: -0.029rem;
+  --text-3xl: 1.875rem;
+  --text-3xl--line-height: 2.375rem;
+  --text-3xl--letter-spacing: -0.04rem;
+  --text-4xl: 2.25rem;
+  --text-4xl--line-height: 2.625rem;
+  --text-4xl--letter-spacing: -0.049rem;
+
+  --radius-default: 0;
+
+  --shadow-card: 0 1px 2px 0 rgb(16 24 40 / 5%), 0 1px 3px 0 rgb(16 24 40 / 4%);
+  --shadow-workspace: 0 1px 2px 0 rgb(16 24 40 / 4%), 0 4px 12px -2px rgb(16 24 40 / 6%);
+  --shadow-pro:
+    inset 1px 1px 1.5px 0 rgb(132 233 245 / 0.78), inset 3px 3px 6px 0 rgb(132 233 245 / 0.5),
+    inset -1px -1px 5px 0 rgb(255 171 76 / 0.48), inset -5px -3px 10px 0 rgb(255 171 76 / 0.51);
+  --shadow-pro-soft:
+    inset 1px 1px 1px 0 rgb(132 233 245 / 0.45), inset 2px 2px 4px 0 rgb(132 233 245 / 0.2),
+    inset -1px -1px 3px 0 rgb(255 171 76 / 0.25), inset -3px -2px 6px 0 rgb(255 171 76 / 0.2);
+  --shadow-pro-button:
+    inset 2px 2px 2.3px 0 rgb(132 233 245 / 0.78), inset 6px 6px 12px 0 rgb(132 233 245 / 0.5),
+    inset -2px -2px 13.1px 0 rgb(255 171 76 / 0.48), inset -11px -7px 24.5px 0 rgb(255 171 76 / 0.51);
+  --shadow-pro-button-hover:
+    inset 2px 2px 2.3px 0 rgb(132 233 245 / 0.95), inset 6px 6px 14px 0 rgb(132 233 245 / 0.7),
+    inset -2px -2px 15px 0 rgb(255 171 76 / 0.65), inset -11px -7px 28px 0 rgb(255 171 76 / 0.7);
+  --shadow-overlay: 0 8px 8px 0 rgb(0 0 0 / 0.08), 0 16px 24px 0 rgb(0 0 0 / 0.12);
+  --shadow-input: 0 1px 2px 0 rgb(16 24 40 / 0.05);
+  --shadow-input-danger:
+    0 1px 2px 0 rgb(16 24 40 / 0.05),
+    0 0 0 3px color-mix(in srgb, var(--color-fg-error) 14%, transparent);
+  --shadow-focus: 0 0 0 1px var(--color-surface), 0 0 0 2px var(--color-primary-500);
+  --shadow-input-focus:
+    0 1px 2px 0 rgb(16 24 40 / 0.05),
+    0 0 0 3px color-mix(in srgb, var(--color-primary-500) 16%, transparent);
+  --inset-shadow-highlight: inset 1px 2px 0 0 var(--shadow-highlight-color);
+  --inset-shadow-pressed: inset 0 2px 3px 0 var(--shadow-inset-color);
+
+  --blur-overlay: 12.5px;
+
+  --grid-template-columns-week-time-sm: 48px repeat(7, minmax(110px, 1fr));
+  --min-width-week-time-sm: calc(48px + 7 * 110px);
+  --grid-template-columns-week-time: 70px repeat(7, minmax(0, 1fr));
+
+  --animate-spin-slow: spin 8s linear infinite;
+}
+
+:root {
+  --shadow-highlight-color: #ffffff;
+  --shadow-inset-color: rgb(0 0 0 / 0.09);
+
+  --chart-label: rgba(100, 116, 139, 1);
+  --chart-grid: rgba(100, 116, 139, 0.08);
+  --chart-axis: rgba(100, 116, 139, 0.2);
+}
+
+[data-appearance='dark'] {
+  color-scheme: dark;
+
+  --color-canvas: #131315;
+  --color-surface: #1b1b1d;
+
+  --color-fg-neutral-primary: rgb(255 255 255 / 0.9);
+  --color-fg-neutral-secondary: rgb(255 255 255 / 0.7);
+  --color-fg-neutral-tertiary: rgb(255 255 255 / 0.55);
+  --color-fg-inverted: #1b1b1d;
+  --color-fg-accent: color-mix(in srgb, var(--color-accent) 80%, white);
+
+  --color-border: rgb(255 255 255 / 0.1);
+  --color-border-light-neutral: rgb(255 255 255 / 0.06);
+  --color-border-medium-neutral: rgb(255 255 255 / 0.18);
+  --color-border-hover-neutral: rgb(255 255 255 / 0.3);
+  --color-border-strong-neutral: rgb(255 255 255 / 0.34);
+
+  --color-provider-mono: #3a3a3c;
+
+  --color-container-neutral: rgb(255 255 255 / 0.04);
+  --color-container-neutral-strong: rgb(255 255 255 / 0.07);
+  --color-container-neutral-stronger: rgb(255 255 255 / 0.12);
+  --color-container-neutral-solid: color-mix(in srgb, white 4%, var(--color-canvas));
+  --color-container-neutral-strong-solid: color-mix(in srgb, white 8%, var(--color-surface));
+  --color-container-neutral-faded: rgb(255 255 255 / 0.03);
+  --color-container-mirrored-light: rgb(255 255 255 / 0.04);
+  --color-container-overlay: color-mix(in srgb, var(--color-surface) 82%, transparent);
+  --color-container-inverted: #e8e8ea;
+  --color-pale-neutral: rgb(255 255 255 / 0.16);
+
+  --color-fg-info: #7fb0f0;
+  --color-fg-progress: #c49bf0;
+  --color-fg-success: #45c08a;
+  --color-fg-warning: #e2a55b;
+  --color-fg-error: #f07c7c;
+
+  --color-dot-neutral: #9ca3af;
+  --color-dot-pale: #64748b;
+  --color-dot-info: #3b82f6;
+  --color-dot-progress: #8b5cf6;
+  --color-dot-success: #22c55e;
+  --color-dot-warning: #f59e0b;
+  --color-dot-error: #ef4444;
+
+  --color-danger: #b93737;
+  --color-danger-hover: color-mix(in srgb, var(--color-danger) 85%, black);
+  --color-fg-danger: #ef6b6b;
+  --color-fg-danger-hover: color-mix(in srgb, var(--color-fg-danger) 80%, white);
+  --color-warning-hover: color-mix(in srgb, var(--color-warning) 85%, white);
+  --color-success: #1c7f53;
+  --color-success-hover: color-mix(in srgb, var(--color-success) 85%, black);
+
+  --color-link: #6ea8f2;
+  --color-link-hover: color-mix(in srgb, var(--color-link) 80%, white);
+
+  --shadow-card: 0 4px 6px 0 rgb(0 0 0 / 0.35);
+  --shadow-overlay: 0 8px 8px 0 rgb(0 0 0 / 0.3), 0 16px 24px 0 rgb(0 0 0 / 0.45);
+  --shadow-highlight-color: rgb(255 255 255 / 0.04);
+  --shadow-inset-color: rgb(0 0 0 / 0.35);
+
+  --chart-label: rgba(203, 213, 225, 0.75);
+  --chart-grid: rgba(203, 213, 225, 0.08);
+  --chart-axis: rgba(203, 213, 225, 0.2);
+}
+
+[dir='rtl'] {
+  --text-xs--letter-spacing: 0;
+  --text-sm--letter-spacing: 0;
+  --text-base--letter-spacing: 0;
+  --text-lg--letter-spacing: 0;
+  --text-xl--letter-spacing: 0;
+  --text-2xl--letter-spacing: 0;
+  --text-3xl--letter-spacing: 0;
+  --text-4xl--letter-spacing: 0;
+}

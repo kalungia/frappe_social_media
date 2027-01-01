@@ -1,0 +1,52 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-12-22 01:10:10.146320",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "account_id",
+  "is_original",
+  "content"
+ ],
+ "fields": [
+  {
+   "default": "0",
+   "description": "0 = original version",
+   "fieldname": "account_id",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Account ID"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_original",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Original"
+  },
+  {
+   "fieldname": "content",
+   "fieldtype": "JSON",
+   "label": "Content"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-22 01:10:10.146320",
+ "modified_by": "Administrator",
+ "module": "Frappe Social Media",
+ "name": "Social Post Version",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

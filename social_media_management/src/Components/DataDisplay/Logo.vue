@@ -1,3 +1,0 @@
-<template>
-    Loge Here
-</template>

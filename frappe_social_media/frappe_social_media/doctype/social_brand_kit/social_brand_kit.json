@@ -1,0 +1,297 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "creation": "2026-12-22 04:17:54.528449",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "look_tab",
+  "logos_section",
+  "logo_primary",
+  "logos_column",
+  "logo_reversed",
+  "colors_section",
+  "colors",
+  "fonts_section",
+  "heading_font",
+  "body_font",
+  "font_note",
+  "photos_section",
+  "photo_source",
+  "photos_column",
+  "logo_on_posts",
+  "backgrounds_section",
+  "backgrounds",
+  "inspiration_section",
+  "inspirations",
+  "voice_tab",
+  "business_name",
+  "tagline",
+  "what_you_do",
+  "audience",
+  "tone",
+  "voice_column",
+  "dos",
+  "donts",
+  "hashtags",
+  "website",
+  "call_to_action",
+  "language",
+  "writing_section",
+  "post_style",
+  "writing_column",
+  "reply_style",
+  "ai_changes",
+  "memory_tab",
+  "memory"
+ ],
+ "fields": [
+  {
+   "fieldname": "look_tab",
+   "fieldtype": "Tab Break",
+   "label": "Look"
+  },
+  {
+   "fieldname": "logos_section",
+   "fieldtype": "Section Break",
+   "label": "Logos"
+  },
+  {
+   "fieldname": "logo_primary",
+   "fieldtype": "Link",
+   "label": "Primary mark",
+   "options": "Social Media Asset"
+  },
+  {
+   "fieldname": "logos_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "logo_reversed",
+   "fieldtype": "Link",
+   "label": "Reversed mark",
+   "options": "Social Media Asset"
+  },
+  {
+   "fieldname": "colors_section",
+   "fieldtype": "Section Break",
+   "label": "Colors"
+  },
+  {
+   "fieldname": "colors",
+   "fieldtype": "Table",
+   "label": "Colors",
+   "options": "Social Brand Color"
+  },
+  {
+   "fieldname": "fonts_section",
+   "fieldtype": "Section Break",
+   "label": "Fonts"
+  },
+  {
+   "fieldname": "heading_font",
+   "fieldtype": "Data",
+   "label": "Headings font"
+  },
+  {
+   "fieldname": "body_font",
+   "fieldtype": "Data",
+   "label": "Body font"
+  },
+  {
+   "fieldname": "font_note",
+   "fieldtype": "Data",
+   "label": "Why these fonts"
+  },
+  {
+   "fieldname": "photos_section",
+   "fieldtype": "Section Break",
+   "label": "Photos and logo"
+  },
+  {
+   "default": "Your photos and stock",
+   "fieldname": "photo_source",
+   "fieldtype": "Select",
+   "label": "Photo source",
+   "options": "Only your photos\nYour photos and stock\nStock"
+  },
+  {
+   "fieldname": "photos_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Sometimes",
+   "fieldname": "logo_on_posts",
+   "fieldtype": "Select",
+   "label": "Logo on posts",
+   "options": "Always\nSometimes\nNever"
+  },
+  {
+   "fieldname": "backgrounds_section",
+   "fieldtype": "Section Break",
+   "label": "Backgrounds"
+  },
+  {
+   "fieldname": "backgrounds",
+   "fieldtype": "Table",
+   "label": "Backgrounds",
+   "options": "Social Brand Image"
+  },
+  {
+   "fieldname": "inspiration_section",
+   "fieldtype": "Section Break",
+   "label": "Posts you love"
+  },
+  {
+   "fieldname": "inspirations",
+   "fieldtype": "Table",
+   "label": "Posts you love",
+   "options": "Social Brand Image"
+  },
+  {
+   "fieldname": "voice_tab",
+   "fieldtype": "Tab Break",
+   "label": "Voice"
+  },
+  {
+   "fieldname": "business_name",
+   "fieldtype": "Data",
+   "label": "Business name"
+  },
+  {
+   "fieldname": "what_you_do",
+   "fieldtype": "Small Text",
+   "label": "What you do"
+  },
+  {
+   "fieldname": "audience",
+   "fieldtype": "Small Text",
+   "label": "Audience"
+  },
+  {
+   "fieldname": "tone",
+   "fieldtype": "Data",
+   "label": "Tone"
+  },
+  {
+   "fieldname": "voice_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "dos",
+   "fieldtype": "Small Text",
+   "label": "Do's"
+  },
+  {
+   "fieldname": "donts",
+   "fieldtype": "Small Text",
+   "label": "Don'ts and words to avoid"
+  },
+  {
+   "fieldname": "hashtags",
+   "fieldtype": "Small Text",
+   "label": "Preferred hashtags"
+  },
+  {
+   "fieldname": "website",
+   "fieldtype": "Data",
+   "label": "Website",
+   "options": "URL"
+  },
+  {
+   "fieldname": "call_to_action",
+   "fieldtype": "Data",
+   "label": "Default call to action"
+  },
+  {
+   "default": "English",
+   "fieldname": "language",
+   "fieldtype": "Data",
+   "label": "Language and spelling"
+  },
+  {
+   "fieldname": "memory_tab",
+   "fieldtype": "Tab Break",
+   "label": "Memory"
+  },
+  {
+   "fieldname": "memory",
+   "fieldtype": "Table",
+   "label": "Memory",
+   "options": "Social Brand Memory"
+  },
+  {
+   "fieldname": "tagline",
+   "fieldtype": "Data",
+   "label": "Tagline"
+  },
+  {
+   "fieldname": "writing_section",
+   "fieldtype": "Section Break",
+   "label": "How you write"
+  },
+  {
+   "description": "How your posts are written, learned from them or written by hand. The AI writer follows it.",
+   "fieldname": "post_style",
+   "fieldtype": "Small Text",
+   "label": "Post style"
+  },
+  {
+   "fieldname": "writing_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "How your replies are written. The reply writer follows it.",
+   "fieldname": "reply_style",
+   "fieldtype": "Small Text",
+   "label": "Reply style"
+  },
+  {
+   "description": "Voice fields the AI changed from a chat, with what they were before, for Undo.",
+   "fieldname": "ai_changes",
+   "fieldtype": "JSON",
+   "hidden": 1,
+   "label": "Changed from chats",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-23 12:18:12.925648",
+ "modified_by": "Administrator",
+ "module": "Frappe Social Media",
+ "name": "Social Brand Kit",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "Social Media Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
